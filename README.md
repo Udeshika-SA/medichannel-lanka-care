@@ -16,7 +16,7 @@
 | **SIS/24/B2/28** | **Anjana** | Manager Operations, Catalog, Session Scheduling (BR-01/02), Reception & SQL Reports |
 | **SIS/24/B2/16** | **Sathya** | Real-Time STOMP WebSockets (RT-01 to RT-04), Notifications, Testing & Documentation |
 
-*(See `FILEbelongs.md` for the complete file-by-file ownership breakdown.)*
+
 
 ---
 
@@ -78,10 +78,10 @@ medichannel/
 
 ---
 
-## Live Deployment URLs *(Fill in after following `SETUPproject.md`)*
+## Live Deployment URLs
 
-- **Frontend (Vercel):** `https://<your-vercel-app>.vercel.app`
-- **Backend API (Render):** `https://<your-render-service>.onrender.com`
-- **Health Check:** `https://<your-render-service>.onrender.com/api/health`
+- **Frontend (Vercel):** `https://medichannel-lanka-care.vercel.app`
+- **Backend API (Render):** `https://medichannel-lanka-care.onrender.com`
+- **Health Check:** `https://medichannel-api.onrender.com/api/health`
 
 *(Note: Never commit test account passwords to GitHub. Submit test credentials only in the university submission form.)*
