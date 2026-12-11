@@ -1,8 +1,8 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { authFetch } from '../../../lib/api';
-import { ErrorState, LoadingState } from '../../../components/UiStates';
+import { authFetch } from '../../lib/api';
+import { ErrorState, LoadingState } from '../../components/UiStates';
 
 export default function AdminAuditLogsPage() {
   const [logs, setLogs] = useState([]);
